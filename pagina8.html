@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ordina & Impara</title>
+  <style>
+    header {
+      background-color: #ff7043;
+      color: white;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .container {  /* contenitore principale che ospita due sezioni affiancate */
+      display: flex;
+      justify-content: space-around; /* spazio tra le due sezioni */
+      padding: 20px;
+    }
+    .menu, .tutorials { /* le due sezioni/colonne */
+      width: 45%;
+      background-color: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    }
+    .menu h2, .tutorials h2 {
+      color: #ff7043;
+    }
+
+    .menu .item {  /* applica queste regole a ogni elemento con classe .item che si trova all’interno di un contenitore con classe .menu */
+      display: flex; /* <p>  e  <button> verranno disposti sulla stessa riga, in modo flessibile */
+      justify-content: space-between; /* il primo elemento va a sinistra, il secondo va a destra, e si crea spazio tra di loro */
+      margin-bottom: 4px;
+      }
+
+      .menu .item p {
+      margin: 0;
+    }
+
+    .menu button {
+      background-color: #ff7043;
+      color: white;
+      border: none;
+      padding: 8px 12px;
+      border-radius: 5px;
+    }
+
+    .tutorials a {
+      color: rgb(0, 0, 0);
+    }
+
+    footer {
+      background-color: #ff7043;
+      color: white;
+      text-align: center;
+      padding: 10px;
+      width: 100%;
+    }
+
+    footer button {
+      background-color: #ff7043;
+      color: white;
+      border: none;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Ordina & Impara</h1>
+    <p>Ordina i tuoi piatti preferiti o scopri come prepararli con i nostri video tutorial!</p>
+  </header>
+
+  <div class="container">
+    <div class="menu">
+      <h2>Menù</h2>
+      
+      <div class="item">
+        <p>Pizza Margherita - €7.00</p>
+        <a href="pagina9.html"> <button> Ordina</button> </a>
+      </div>
+
+      <div class="item">
+        <p>Pasta alla carbonara - €10.00</p>
+        <a href="pagina9.html"> <button> Ordina</button> </a>
+      </div>
+
+      <div class="item">
+        <p>Paella - €14.00</p>
+        <a href="pagina9.html"> <button> Ordina</button> </a>
+      </div>
+
+      <div class="item">
+        <p>Churros - €3.50</p>
+        <a href="pagina9.html"> <button> Ordina</button> </a>
+      </div>
+
+      <div class="item">
+        <p>Anatra alla pechinese- €12.00</p>
+        <a href="pagina9.html"> <button> Ordina</button> </a>
+      </div>
+
+      <div class="item">
+        <p>JiaoZi - €6.50 /10 pz</p>
+        <a href="pagina9.html"> <button> Ordina</button> </a>
+      </div>
+
+      <div class="item">
+        <p>Sushi Misto - €15.00</p>
+        <a href="pagina9.html"> <button> Ordina</button> </a>
+      </div>
+
+      <div class="item">
+        <p>Takoyaki - €3.50 /6 pz</p>
+        <a href="pagina9.html"> <button> Ordina</button> </a>
+      </div>
+
+    </div>
+
+    <div class="tutorials">
+      <h2>Video Tutorial</h2>
+      <p><a href="https://www.youtube.com/watch?v=video1" style="text-decoration: none;" target="_blank">Guida alla preparazione della Pizza Margherita</a></p>
+      <p><a href="https://www.youtube.com/watch?v=video2" style="text-decoration: none;" target="_blank">Guida alla preparazione della Pasta alla carbonara </a></p>
+      <p><a href="https://www.youtube.com/watch?v=video3" style="text-decoration: none;" target="_blank">Guida alla preparazione della Paella</a></p>
+      <p><a href="https://www.youtube.com/watch?v=video4" style="text-decoration: none;" target="_blank">Guida alla preparazione del Churros</a></p>
+      <p><a href="https://www.youtube.com/watch?v=video5" style="text-decoration: none;" target="_blank">Guida alla preparazione del JiaoZi</a></p>
+      <p><a href="https://www.youtube.com/watch?v=video6" style="text-decoration: none;" target="_blank">Guida alla preparazione del Hot Pot</a></p>
+      <p><a href="https://www.youtube.com/watch?v=video7" style="text-decoration: none;" target="_blank">Guida alla preparazione del Sushi</a></p>
+      <p><a href="https://www.youtube.com/watch?v=video8" style="text-decoration: none;" target="_blank">Guida alla preparazione del Takoyaki</a></p>
+    </div>
+  </div>
+
+  <footer>
+    <a href="pagina3.html">
+      <button>Back to Home</button>
+    </a>
+  </footer>  
+
+</body>
+</html>

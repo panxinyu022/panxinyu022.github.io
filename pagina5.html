@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cibi Spagnoli</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      margin: 0;
+      background-color: #fffaf5;
+      color: #333;
+    }
+
+    header {
+      background-color: #2196f3;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .main-container {
+      padding: 30px;
+      display: flex;
+      flex-direction: column;
+      gap: 30px;
+      width: 100%;
+      max-width: none;
+      box-sizing: border-box;
+      padding-bottom: 100px;
+    }
+
+    .dish {
+      background-color: #fff;
+      border-radius: 10px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      overflow: hidden;
+      margin: 0 auto;
+      width: 90%;
+    }
+
+    .dish img {
+      width: 100%;
+      height: 250px;
+      object-fit: cover;
+    }
+
+    .dish-content {
+      padding: 20px;
+    }
+
+    .dish-content h2 {
+      margin-top: 0;
+      color: #2196f3;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between; /* Spazio tra i link */
+      background: #2196f3;
+      color: white;
+      padding: 8px;  /* spessore del footer background verde*/
+      width: 100%;  /* larghezza: occupa tutto lo schermo*/
+    }
+
+    footer a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      flex: 1; /* Riempi automaticamente la larghezza disponibile */
+      text-align: center; /* Centra il testo dei link */
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🇪🇸 Cibi Tipici Spagnoli</h1>
+  </header>
+
+  <div class="main-container">
+
+    <div class="dish">
+      <img src="img/paella.jpeg" alt="Paella">
+      <div class="dish-content">
+        <h2>Paella</h2>
+        <p>La paella è uno dei piatti più iconici della Spagna, originario della regione di Valencia. È preparata con riso, zafferano, verdure, carne e/o frutti di mare.</p>
+      </div>
+    </div>
+
+    <div class="dish">
+      <img src="img/Jamón Ibérico.jpg" alt="Jamón ibérico">
+      <div class="dish-content">
+        <h2>Jamón Ibérico</h2>
+        <p>Il Jamón Ibérico è un prosciutto stagionato ottenuto da maiali iberici. È famoso per il suo sapore ricco e la consistenza unica, spesso servito in sottili fette.</p>
+      </div>
+    </div>
+
+    <div class="dish">
+      <img src="https://images.ctfassets.net/cgdo009ak8b6/5P6V8kYcciBduNXWFF6te3/eec0983a8a7f168d5b75ca593ef244b7/__7.jpg" alt="Churros">
+      <div class="dish-content">
+        <h2>Churros</h2>
+        <p>I churros sono dolci fritti dalla forma allungata, spesso accompagnati da una tazza di cioccolata calda in cui intingerli. Tipici della colazione o della merenda in Spagna.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <footer>
+    <a href="pagina4.html">Back</a>
+    <a href="pagina3.html">Home</a>
+    <a href="pagina6.html">Next</a>
+  </footer>
+
+</body>
+</html>
